@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
+import { Manrope, Cal_Sans } from "next/font/google";
 import "./globals.css";
 
 const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"], display: "swap" });
+
+const calSans = Cal_Sans({ variable: "--font-cal-sans", weight: "400", subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.leevelop.com.br"),
@@ -18,5 +20,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="pt-BR"><body className={manrope.variable}>{children}</body></html>;
+  return <html lang="pt-BR"><body className={`${manrope.variable} ${calSans.variable}`}>{children}</body></html>;
 }
