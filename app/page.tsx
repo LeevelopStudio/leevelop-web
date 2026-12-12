@@ -10,8 +10,9 @@ import { Footer } from "@/components/layout/Footer";
 export default function Home() {
   return (
     <>
+      <a className="skipLink" href="#main-content">Pular para o conteúdo</a>
       <Header />
-      <main>
+      <main id="main-content">
         <Hero />
         <Solutions />
         <ExpertiseBands />
