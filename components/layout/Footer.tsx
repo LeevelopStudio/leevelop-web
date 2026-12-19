@@ -9,7 +9,7 @@ export function Footer() {
         <div className={styles.top}>
           <div>
             <h2>Vamos construir algo que<br /> realmente <span>faça sentido?</span></h2>
-            <p>Conte um pouco sobre o seu desafio.<br />A gente começa entendendo antes de construir.</p>
+            <p>Conte um pouco sobre o seu desafio.<br /> A gente começa entendendo antes de construir.</p>
           </div>
           <Link className={styles.cta} href={contactFormHref}>
             Vamos conversar <span aria-hidden="true">→</span>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { contactTopics, createContactMailto, isContactTopic } from "./contact-message";
+import { contactEmail, contactTopics, createContactMailto, isContactTopic } from "./contact-message";
 import styles from "./ContactSection.module.css";
 
 export function ContactForm() {
@@ -26,7 +26,14 @@ export function ContactForm() {
   }
 
   return (
-    <form className={styles.form} onSubmit={handleSubmit} aria-label="Conte sobre seu desafio">
+    <form
+      className={styles.form}
+      action={`mailto:${contactEmail}`}
+      method="post"
+      encType="text/plain"
+      onSubmit={handleSubmit}
+      aria-label="Conte sobre seu desafio"
+    >
       <label className={styles.field}>
         <span>Como podemos chamar você?</span>
         <input name="name" placeholder="Seu nome" autoComplete="name" maxLength={100} required />

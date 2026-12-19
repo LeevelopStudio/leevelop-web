@@ -48,7 +48,7 @@
   width: min(300px, 100%);
   padding: 14px 24px;
   border-radius: var(--radius-pill);
-  background: linear-gradient(90deg, #2184cf, #14869a);
+  background: linear-gradient(90deg, #2176b8, #117687);
   color: #fff;
   font-size: 18px;
   font-weight: 600;
@@ -60,9 +60,10 @@
 }
 
 .links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: clamp(2rem, 6.5vw, 5.5rem);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1058px;
+  gap: 24px;
   margin-top: clamp(3.5rem, 10vw, 8rem);
 }
 
@@ -123,6 +124,14 @@
   background: linear-gradient(90deg, #339dff, #236995 56%, #29b9cd);
   background-clip: text;
   color: transparent;
+}
+
+@media (max-width: 900px) {
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+  }
 }
 
 @media (max-width: 600px) {

@@ -39,8 +39,8 @@
   flex-shrink: 0;
 }
 
-.blue { color: var(--color-blue-500); }
-.cyan { color: var(--color-cyan-500); }
+.blue { color: #3096f3; }
+.cyan { color: #239fb1; }
 .indigo { color: var(--color-indigo-600); }
 
 .description {
@@ -52,6 +52,10 @@
 }
 
 @media (max-width: 600px) {
+  .title {
+    font-size: clamp(2rem, 9.4vw, 3.5rem);
+  }
+
   .hero {
     gap: 24px;
     padding-block: 36px 40px;

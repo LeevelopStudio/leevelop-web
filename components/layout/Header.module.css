@@ -24,6 +24,26 @@
   line-height: 20px;
 }
 
+.availability::before,
+.availability::after {
+  position: absolute;
+  top: 0;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  content: "";
+}
+
+.availability::before {
+  right: calc(100% - 1px);
+  background: radial-gradient(circle at bottom left, transparent 24px, #373737 24.5px);
+}
+
+.availability::after {
+  left: calc(100% - 1px);
+  background: radial-gradient(circle at bottom right, transparent 24px, #373737 24.5px);
+}
+
 .statusDot {
   flex: 0 0 8px;
   height: 8px;
@@ -123,6 +143,11 @@
 
   .inner {
     margin-top: 20px;
+  }
+
+  .availability::before,
+  .availability::after {
+    display: none;
   }
 
   .availability {
