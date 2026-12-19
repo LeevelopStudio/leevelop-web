@@ -1,5 +1,6 @@
 import Link from "next/link";
 import styles from "./Hero.module.css";
+import { contactHref } from "../layout/navigation";
 
 export function Hero() {
   return (
@@ -16,7 +17,7 @@ export function Hero() {
           <p className={styles.description}>
             Seu negócio cresceu. Agora, algumas decisões já não são tão simples quanto antes.
           </p>
-          <Link className={styles.cta} href="mailto:contato@leevelop.com.br?subject=Vamos%20conversar">
+          <Link className={styles.cta} href={contactHref}>
             Vamos conversar <span aria-hidden="true">→</span>
           </Link>
         </div>

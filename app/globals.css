@@ -24,6 +24,8 @@
   --color-border: #e5ebf0;
 
   /* Typography */
+  --font-display: var(--font-cal-sans), Arial, Helvetica, sans-serif;
+  --font-body-inter: var(--font-inter), Arial, Helvetica, sans-serif;
   --font-sans: var(--font-manrope), Arial, Helvetica, sans-serif;
   --font-size-xs: 0.75rem;
   --font-size-sm: 0.875rem;
